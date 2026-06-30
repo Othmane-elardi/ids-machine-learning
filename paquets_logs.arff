@@ -1,0 +1,11 @@
+@relation PaquetsCapture
+
+@attribute Horodatage string
+@attribute Protocole {TCP, UDP, ICMP, N/A}
+@attribute 'IP Source' string
+@attribute 'IP Destination' string
+@attribute 'Port Source' integer
+@attribute 'Port Destination' integer
+@attribute Taille integer
+
+@data

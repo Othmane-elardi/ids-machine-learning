@@ -1,0 +1,15 @@
+# Build Maven
+target/
+*.class
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
